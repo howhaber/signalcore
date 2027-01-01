@@ -1,16 +1,16 @@
 {
-  "rsi15m": 63.3,
-  "stoch15m": 67.58,
-  "macdHist15m": 13.41,
-  "emaPrice15m": 49524.71,
-  "rsi1h": 50.5,
-  "stoch1h": 63.63,
-  "macdHist1h": 26.55,
-  "emaPrice1h": 48858.15,
-  "rsi4h": 51.59,
-  "stoch4h": 40.77,
-  "macdHist4h": -20.66,
-  "emaPrice4h": 51007.79,
+  "rsi15m": 45.9,
+  "stoch15m": 52.46,
+  "macdHist15m": -6.98,
+  "emaPrice15m": 49473.85,
+  "rsi1h": 43.26,
+  "stoch1h": 44.42,
+  "macdHist1h": -9.49,
+  "emaPrice1h": 48881.79,
+  "rsi4h": 48.57,
+  "stoch4h": 37.5,
+  "macdHist4h": -67.94,
+  "emaPrice4h": 50973.64,
   "rsiDaily": 48.45,
   "stochDaily": 76.01,
   "macdHistDaily": 901.37,
@@ -23,26 +23,26 @@
   "r3": 83719.67,
   "levelsByTimeframe": {
     "15m": {
-      "s1": 49103.57,
-      "s2": 48214.67,
+      "s1": 48902.18,
+      "s2": null,
       "s3": null,
-      "r1": 49588.03,
-      "r2": null,
-      "r3": null
+      "r1": 49573.32,
+      "r2": 51121.02,
+      "r3": 51410.72
     },
     "1h": {
-      "s1": 48288.13,
-      "s2": 47752.33,
+      "s1": 48295.07,
+      "s2": 47759.27,
       "s3": null,
-      "r1": 49663.77,
+      "r1": 49656.83,
       "r2": null,
       "r3": null
     },
     "4h": {
-      "s1": 48871.77,
-      "s2": 47882.67,
-      "s3": 46404.87,
-      "r1": 50895.13,
+      "s1": 48865.99,
+      "s2": 47876.89,
+      "s3": 46399.09,
+      "r1": 50900.91,
       "r2": null,
       "r3": null
     },
@@ -56,10 +56,10 @@
     }
   },
   "source": "bybit",
-  "rsi": 63.3,
-  "stoch": 67.58,
-  "macd": "bullish",
-  "ema": "price above",
+  "rsi": 45.9,
+  "stoch": 52.46,
+  "macd": "bearish",
+  "ema": "price below",
   "bias": "neutral",
-  "updated": "2027-01-01T11:00:04.529Z"
+  "updated": "2027-01-01T17:00:03.462Z"
 }
